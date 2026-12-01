@@ -6,6 +6,8 @@ Aplicación de escritorio en Python para síntesis aditiva, análisis FFT y reco
 
 Isaac Bañuelos Campos
 
+Edgar Yael Acosta Fuentes
+
 Mariana Guadalupe Hernandez Hernandez
 
 Julia Lupe Medina Gutierrez
